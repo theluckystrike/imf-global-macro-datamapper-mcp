@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/imf-global-macro-datamapper-mcp",
+  "title": "IMF Global Macro DataMapper MCP",
+  "description": "Live IMF DataMapper macro indicators, country snapshots, WEO forecasts, and country comparisons.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/imf-global-macro-datamapper-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/imf-global-macro-datamapper-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://imf-global-macro-datamapper-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
